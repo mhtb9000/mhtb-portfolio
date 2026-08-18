@@ -1,0 +1,23 @@
+body {
+    background: #ffffff;
+    color: #111111;
+    font-family: Arial, sans-serif;
+}
+
+.tagline {
+    color: #666666;
+}
+
+.intro {
+    color: #444444;
+}
+
+.links a {
+    color: #111111;
+    border: 1px solid #cccccc;
+}
+
+.links a:hover {
+    background: #111111;
+    color: #ffffff;
+}
